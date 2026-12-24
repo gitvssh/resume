@@ -23,7 +23,7 @@ for name, filename in [('KR', 'NanumGothic.ttf'), ('KR-Bold', 'NanumGothicBold.t
     pdfmetrics.registerFont(TTFont(name, '/usr/share/fonts/truetype/nanum/' + filename))
 pdfmetrics.registerFontFamily('KR', normal='KR', bold='KR-Bold', italic='KR', boldItalic='KR-Bold')
 W,H = A4
-DATE, FILE_DATE = '2026.10.01', '20261001'
+DATE, FILE_DATE = '2026.12.24', '20261224'
 INK = HexColor('#19283a')
 MUTED = HexColor('#566477')
 BLUE = HexColor('#255da1')
@@ -38,7 +38,7 @@ STYLES = {
 }
 CAREER = [
  ('핀테크 기업', '2025.04 - 현재', 'Tech Lead / Senior Backend & Platform Engineer', [
-  '선불결제 백엔드의 승인·충전·결제·환불·정산 설계·개발을 PL로 이끄는 중. 원장 정합성, 멱등성, 트랜잭션·외부 연계 경계를 설계.',
+  '선불결제 백엔드의 승인·충전·결제·환불·정산을 PL로 설계·개발해 2026년 10월 운영 환경에 오픈. 원장 정합성, 멱등성, 트랜잭션·외부 연계 경계를 설계.',
   'React Native 모바일 POS를 PoC부터 운영 1.0 배포까지 주도. 관측성·구성 자동화·시크릿 관리 기반을 구축.'
  ]),
  ('Lowall', '2023.04 - 2025.03', 'Lead Developer / Co-founder', [
@@ -52,10 +52,10 @@ CAREER = [
  ]),
 ]
 CASES = {
- 'payment': ('선불결제 플랫폼', '업무 프로젝트 · 개발 중', 'payment-platform', [
+ 'payment': ('선불결제 플랫폼', '업무 프로젝트 · 2026.10 운영 오픈', 'payment-platform', [
   '승인·충전·결제·환불·정산의 상태 전이와 지갑·원장 불변식을 모델링. Hexagonal Architecture와 Modular Monolith로 경계를 분리했습니다.',
-  '동기 트랜잭션과 Outbox/DLQ를 조합해 중복 요청, 외부 연계 실패, 재처리 경로를 설계했습니다. 운영 중인 모바일 POS와 별도 개발 범위입니다.',
-  '개발환경 리허설: 수동 롤백 후 서비스 복귀 16초, Git 상태 재수렴까지 5분 40초, 특정 시각 복원 38초(목표 이후 기록 0건).'
+  '동기 트랜잭션과 Outbox/DLQ를 조합해 중복 요청, 외부 연계 실패, 재처리 경로를 설계했고, 2026년 10월 운영 환경에 열었습니다. 운영 중인 모바일 POS와 별도 범위입니다.',
+  '운영 오픈 전 개발환경 리허설에서 수동 롤백 후 서비스 복귀 16초, Git 상태 재수렴까지 5분 40초, 특정 시각 복원 38초(목표 이후 기록 0건)를 기록했습니다.'
  ]),
  'mcp': ('권한을 분리한 MCP 도구 플랫폼', '개인 프로젝트 · 사용 중', 'mcp-platform', [
   'AI가 원문·검색·DB를 조회하도록 Python MCP 서비스를 구현하고 자격·도구·배포 경계를 분리했습니다. Claude Code·Codex·ChatGPT 세 앱이 같은 원문과 데이터를 직접 조회하며 사용 중입니다.',
