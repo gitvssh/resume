@@ -10,7 +10,7 @@ const presentation: IPresentation.Payload = {
       at: '2024-05',
       descriptions: [
         {
-          content: 'Linux Foundation · 2026년 5월 만료',
+          content: 'Linux Foundation',
         },
       ],
     },
@@ -20,7 +20,7 @@ const presentation: IPresentation.Payload = {
       at: '2023-10',
       descriptions: [
         {
-          content: 'AWS · 2026년 10월 만료',
+          content: 'AWS',
         },
       ],
     },
